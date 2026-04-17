@@ -18,3 +18,8 @@ This project demonstrates the use of AI tools like ChatGPT and Gemini for data-r
 
 ## Outcome
 Improved productivity and efficiency by using AI tools in data analysis tasks.
+
+## Key Skills Demonstrated
+- Prompt Engineering
+- Data Analysis using AI
+- Automation using AI tools
